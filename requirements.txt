@@ -1,0 +1,2 @@
+litellm[proxy]==1.77.7  # 1.97.0 breaks against current fastapi (missing get_flat_dependant)
+# yfinance added at Phase 3
